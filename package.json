@@ -1,0 +1,16 @@
+{
+  "name": "discord-ticket-bot",
+  "version": "1.0.0",
+  "description": "bot de tickets",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "discord.js": "^14.25.1"
+  }
+}
